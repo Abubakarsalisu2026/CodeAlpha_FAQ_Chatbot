@@ -31,7 +31,7 @@ CodeAlpha_FAQ_Chatbot/
 
 ### 1. Clone the repository
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/Abubakarsalisu2026/CodeAlpha_FAQ_Chatbot
 ```
 ### 2. Open the project folder
 ```bash
