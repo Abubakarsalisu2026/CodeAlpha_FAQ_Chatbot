@@ -48,9 +48,9 @@ while True:
         print("\nChatbot: Goodbye! Thanks for chatting.")
         break
     elif message in ["hi", "hello", "hey"]:
-        print("\nChatbot: You're welcome!. How can I help you today?")
+        print("\nChatbot: Hello! Welcome. How can I help you today?")
     elif message in ["thank you", "thanks"]:
-        print("\nChatbot: You're welcome Happy to help.")
+        print("\nChatbot: You're welcome! Happy to help.")
     elif message in ["good morning", "good afternoon", "good evening"]:
         print("\nChatbot: Hello! I hope you're having a great day.")
     else:
