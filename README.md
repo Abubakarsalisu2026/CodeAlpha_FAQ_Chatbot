@@ -24,7 +24,7 @@ CodeAlpha_FAQ_Chatbot/
 |__chatbot.py
 |__faq_data.py
 |__README.md
-|__requirement.txst
+|__requirementS.txst
 |__ .gitignore
 ```
 ## Installation and Setup
