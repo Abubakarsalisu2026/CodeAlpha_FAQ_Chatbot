@@ -52,7 +52,7 @@ while True:
     elif message in ["thank you", "thanks"]:
         print("\nChatbot: You're welcome! Happy to help.")
     elif message in ["good morning", "good afternoon", "good evening"]:
-        print("\nChatbot: Hello! I hope you're having a great day.")
+        print("\nChatbot: You're welcome!. How can I help you today?")
     else:
         # Get chatbot response
         response = get_answer(user_question)
